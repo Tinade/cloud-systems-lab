@@ -1,0 +1,9 @@
+# Python scratch / learning files
+python/day1_*.py
+
+# Python noise
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
